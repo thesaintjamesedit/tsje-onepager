@@ -13,6 +13,18 @@ body {
   padding: 1vw 2vw;
 }
 
+#logo {
+  background-image: url('./img/logo.png');
+  background-repeat: none;
+  background-size: cover;
+  height: 16vh;
+  margin: 1vw;
+  overflow: hidden;;
+  text-indent: -9999px;
+  width: 20vh;
+  white-space: nowrap;
+}
+
 #rack {
   background-image: url('./img/rack.png');
   background-repeat: no-repeat;
@@ -22,5 +34,5 @@ body {
   min-width: 400px;
   position: fixed;
   right: 0;
-  width: 40vw;
+  width: calc(300px + 15vw);
 }
