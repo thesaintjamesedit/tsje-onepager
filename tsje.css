@@ -72,10 +72,13 @@ body {
 }
 
 #map {
-  border-radius:8px;
-  height:0;
-  max-width:55vw;
-  overflow:hidden;
-  padding-bottom:56.25%;
-  position:relative;
+  border-radius: 8px;
+  max-width: 55vw;
+  overflow: hidden;
+}
+
+#map img {
+  display: block;
+  height: auto;
+  width: 100%;
 }
