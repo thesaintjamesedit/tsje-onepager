@@ -100,11 +100,19 @@ nav a:focus-visible {
   background-size: 100%;
   bottom: 0;
   height: 90vh;
+  left: calc(200px + 30vw);
   min-width: 400px;
   position: fixed;
-  right: 0;
-  width: calc(300px + 15vw);
+  right: auto;
+  width: calc(200px + 25vw);
 }
+@media screen and (min-width: 800px) {
+  #rack {
+    left: auto;
+    right: 0;
+  }
+}
+
 
 section {
   min-height: 400px;
