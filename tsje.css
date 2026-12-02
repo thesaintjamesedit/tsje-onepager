@@ -72,8 +72,10 @@ body {
 }
 
 #map {
+  aspect-ratio: 16 / 9;
+  background-color: rgb(255 255 255 / 40%);
   border-radius: 8px;
-  max-width: 55vw;
+  max-width: min(640px, 55vw);
   overflow: hidden;
 }
 
