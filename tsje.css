@@ -9,14 +9,29 @@ html {
   }
 }
 
-section {
-  min-height: 400px;
-  scroll-margin-top: 2vw;
+body {
+  margin: 0;
+  min-height: 100%;
+  padding: 1vw 2vw 0;
+}
+
+header {
+  align-items: center; /* nav centered on #logo box */
+  display: flex;
+  gap: 5vw;
+  margin-bottom: 20vh;;
+}
+
+/* Nudge nav up from the logo's center (50%) to the "Saint James" line
+   (~36% down logo.png): 14% of the 16vh logo height. */
+nav {
+  position: relative;
+  top: calc(-0.11 * 16vh);
 }
 
 nav ul {
   display: flex;
-  gap: 1.5em;
+  gap: 3vw;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -36,12 +51,6 @@ nav a:hover,
 nav a:focus-visible {
   text-decoration: underline;
   text-underline-offset: 0.3em;
-}
-
-body {
-  margin: 0;
-  min-height: 100%;
-  padding: 1vw 2vw;
 }
 
 #logo {
@@ -66,7 +75,7 @@ body {
   left: 0;
   pointer-events: none;
   position: fixed;
-  width: 800px;
+  width: calc(90vw - 10px);
   z-index: -1;
 }
 
@@ -80,9 +89,10 @@ body {
 }
 
 @keyframes mural-rise {
-  from { transform: translateY(50%); } /* half hidden below the fold */
-  to   { transform: translateY(20%); } /* bottom 20% still below the fold */
+  from { transform: translateY(60%); } /* half hidden below the fold */
+  to   { transform: translateY(30%); } /* bottom 20% still below the fold */
 }
+
 
 #rack {
   background-image: url('./img/rack.png');
@@ -96,4 +106,7 @@ body {
   width: calc(300px + 15vw);
 }
 
+section {
+  min-height: 400px;
+  scroll-margin-top: 2vw;
 }
