@@ -30,7 +30,17 @@
 
 
   <section id="hours">
-    <h2>Hours</h2>
+    <div class="card">
+      <h2>Hours</h2>
+      <dl class="hours">
+        {%- for row in hours %}
+        <div{% if row.time == "Closed" %} class="closed"{% endif %}>
+          <dt>{{ row.days }}</dt>
+          <dd>{{ row.time }}</dd>
+        </div>
+        {%- endfor %}
+      </dl>
+    </div>
   </section>
 
   <section id="brands">

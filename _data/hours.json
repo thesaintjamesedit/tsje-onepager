@@ -1,0 +1,6 @@
+[
+  { "days": "Mon – Tue", "time": "Closed" },
+  { "days": "Wed – Fri", "time": "11am – 5pm" },
+  { "days": "Sat",       "time": "10am – 5pm" },
+  { "days": "Sun",       "time": "11am – 4pm" }
+]
