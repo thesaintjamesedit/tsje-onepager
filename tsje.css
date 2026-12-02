@@ -49,8 +49,13 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
+  color: rgb(234, 33, 90, 0.8);
   text-decoration: underline;
   text-underline-offset: 0.3em;
+  text-decoration-color: rgb(234, 33, 90, 0.6);
+  text-decoration-thickness: .125em;
+  text-underline-offset: 0.3em;
+  transition: all 150ms;
 }
 
 #logo {
