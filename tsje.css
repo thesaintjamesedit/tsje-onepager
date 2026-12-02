@@ -10,6 +10,7 @@ html {
 }
 
 section {
+  min-height: 400px;
   scroll-margin-top: 2vw;
 }
 
@@ -38,10 +39,6 @@ nav a:focus-visible {
 }
 
 body {
-  background-image: url('./img/tsje-mural.png');
-  background-position: 0 100%;
-  background-repeat: no-repeat;
-  background-size: 800px;
   margin: 0;
   min-height: 100%;
   padding: 1vw 2vw;
@@ -57,6 +54,34 @@ body {
   text-indent: -9999px;
   width: 20vh;
   white-space: nowrap;
+}
+
+/* Mural parallax: starts partly below the fold and rises as the page scrolls. */
+#mural {
+  aspect-ratio: 1200 / 923; /* matches img/tsje-mural.png */
+  background-image: url('./img/tsje-mural.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  width: 800px;
+  z-index: -1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    #mural {
+      animation: mural-rise linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
+@keyframes mural-rise {
+  from { transform: translateY(50%); } /* half hidden below the fold */
+  to   { transform: translateY(20%); } /* bottom 20% still below the fold */
 }
 
 #rack {
