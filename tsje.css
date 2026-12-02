@@ -100,7 +100,7 @@ nav a:focus-visible {
   background-size: 100%;
   bottom: 0;
   height: 90vh;
-  left: calc(200px + 30vw);
+  left: calc(120px + 35vw);
   min-width: 400px;
   position: fixed;
   right: auto;
