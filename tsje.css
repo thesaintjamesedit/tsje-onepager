@@ -115,7 +115,7 @@ nav a:focus-visible {
 
 
 section {
-  min-height: 400px;
+  padding: 2vw 0;
   scroll-margin-top: 2vw;
 }
 
@@ -148,7 +148,7 @@ section {
   position: absolute;
 }
 
-.card h2 {
+h2 {
   color: #6B4F55;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.9rem;
@@ -190,4 +190,32 @@ section {
 
 .hours .closed {
   color: #9A8589;
+}
+
+#location h2 {
+  color: #F2DFE0;
+}
+
+#location {
+  background-color: rgba(107, 79, 85, 0.9);
+  color: #F2DFE0;
+  display: block;
+  margin-bottom: -2vw;
+  margin-left: -2vw;
+  padding: 2vw 2vw 6vw;
+  position: relative;
+}
+
+address a {
+  color: #F2DFE0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.5em;
+  text-decoration-color: rgb(234, 33, 90, 0.5);
+  text-decoration-thickness: .125em;
+  text-underline-offset: 1.5px;
+  transition: all 150ms;
+}
+address a:hover {
+  color: rgba(255, 210, 223, 0.9);
+  text-decoration-color: rgb(234, 33, 90, 0.9);
 }
