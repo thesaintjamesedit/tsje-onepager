@@ -213,6 +213,7 @@ h2 {
 
 address a {
   color: #F2DFE0;
+  display: inline-block;
   font-family: 'Montserrat', sans-serif;
   font-size: 1.5em;
   text-decoration-color: rgb(234, 33, 90, 0.5);
@@ -223,4 +224,7 @@ address a {
 address a:hover {
   color: rgba(255, 210, 223, 0.9);
   text-decoration-color: rgb(234, 33, 90, 0.9);
+}
+address a span {
+  display: block;
 }
