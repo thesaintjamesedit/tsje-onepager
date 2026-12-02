@@ -70,3 +70,12 @@ body {
   right: 0;
   width: calc(300px + 15vw);
 }
+
+#map {
+  border-radius:8px;
+  height:0;
+  max-width:55vw;
+  overflow:hidden;
+  padding-bottom:56.25%;
+  position:relative;
+}
