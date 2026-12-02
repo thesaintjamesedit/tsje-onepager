@@ -2,13 +2,14 @@
 // Docs: https://developers.google.com/maps/documentation/maps-static/start
 // Styling: https://developers.google.com/maps/documentation/maps-static/styling
 import { readFileSync } from "node:fs";
+import 'dotenv/config';
 
 const styles = JSON.parse(
   readFileSync(new URL("./mapStyles.json", import.meta.url), "utf8")
 );
 
 // TODO: swap for the store's street address or "lat,lng" for exact placement.
-const location = "The Saint James Edit";
+const location = "1560 Selby Ave St Paul MN";
 
 // JSON style array -> Static Maps `style=` params
 // e.g. feature:road.highway|element:all|color:0xffb3b3
